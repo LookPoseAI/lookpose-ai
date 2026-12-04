@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LookPose AI 中文文档中心 — 工作室指南、Chrome 插件与更新日志</title>
+  <meta name="description" content="LookPose AI 官方中文用户文档：445+ 多角度姿势库、5 种体型、Chrome 跨站一键试穿插件、4 大 AI 生图模型指南与隐私架构说明。" />
+  <link rel="canonical" href="https://lookposeai.github.io/lookpose-ai/zh-cn/" />
+  <link rel="alternate" hreflang="en" href="https://lookposeai.github.io/lookpose-ai/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://lookposeai.github.io/lookpose-ai/zh-cn/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://lookposeai.github.io/lookpose-ai/zh-tw/" />
+  <link rel="alternate" hreflang="ja" href="https://lookposeai.github.io/lookpose-ai/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://lookposeai.github.io/lookpose-ai/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://lookposeai.github.io/lookpose-ai/" />
+  <meta property="og:title" content="LookPose AI 中文文档中心 — 工作室指南、Chrome 插件与更新日志" />
+  <meta property="og:description" content="LookPose AI 官方中文用户文档：445+ 多角度姿势库、5 种体型、Chrome 跨站一键试穿插件、4 大 AI 生图模型指南与隐私架构说明。" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/01-hero-promo.png" />
+  <meta property="og:url" content="https://lookposeai.github.io/lookpose-ai/zh-cn/" />
+  <link rel="icon" href="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/logo.png" />
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --border: #e7e5e4;
+      --text: #1c1917;
+      --muted: #57534e;
+      --accent: #111827;
+      --accent-soft: #f5f5f4;
+      --blue: #2563eb;
+      --emerald: #059669;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 250, 249, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 15.5px;
+    }
+    .brand img { width: 30px; height: 30px; border-radius: 8px; }
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+    }
+    .nav-links a { color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .lang-bar {
+      display: inline-flex;
+      gap: 4px;
+      background: var(--accent-soft);
+      padding: 3px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-pill {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted) !important;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .lang-pill.active {
+      background: var(--accent);
+      color: #ffffff !important;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 17px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 13.5px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { text-decoration: none; opacity: 0.92; transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #ffffff !important; }
+    .btn-secondary { background: var(--surface); color: var(--text) !important; border: 1px solid var(--border); }
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 34px 30px;
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--emerald);
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(26px, 3.8vw, 36px); line-height: 1.25; margin: 0 0 12px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 15.5px; max-width: 780px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
+    .hero-img { width: 100%; border-radius: 12px; border: 1px solid var(--border); display: block; }
+    h2 { font-size: 22px; margin: 40px 0 14px; letter-spacing: -0.015em; }
+    h3 { font-size: 16.5px; margin: 0 0 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+    .card p { color: var(--muted); font-size: 14.5px; margin: 0 0 12px; }
+    .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
+    .card li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; font-size: 14.5px; }
+    th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--border); }
+    th { background: var(--accent-soft); font-weight: 600; }
+    tr:last-child td { border-bottom: none; }
+    .screenshots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    figure { margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    figure img { width: 100%; display: block; }
+    figcaption { padding: 10px 14px; font-size: 13px; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); margin-top: 56px; padding-top: 24px; font-size: 13.5px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="https://lookposeai.github.io/lookpose-ai/zh-cn/">
+        <img src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/logo.png" alt="LookPose AI" />
+        <span>LookPose AI 文档中心</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#quickstart">快速上手</a>
+        <a href="#extension">Chrome 插件</a>
+        <a href="#models">模型与积分</a>
+        <a href="#privacy">隐私安全</a>
+        <a href="https://github.com/LookPoseAI/lookpose-ai/issues">问题反馈</a>
+        <span class="lang-bar" aria-label="Language"><a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/">EN</a> <a class="lang-pill active" href="https://lookposeai.github.io/lookpose-ai/zh-cn/">简中</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/zh-tw/">繁中</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/ja/">日本語</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/ko/">한국어</a></span>
+        <a class="btn btn-primary" href="https://lookposeai.com/zh-cn/">打开 Web 工作室</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">官方公开文档与发布中心 · v0.1.0</span>
+      <h1>LookPose AI 官方用户文档</h1>
+      <p class="lead">了解如何在 <a href="https://lookposeai.com/zh-cn/">LookPose AI Web 工作室</a> 中组合 <strong>445+ 多角度线稿姿势</strong>、<strong>240+ 分类穿搭</strong>、<strong>100+ 时尚模特</strong> 与 <strong>5 种体型</strong>，或通过官方 Chrome 虚拟试穿插件在 Amazon、Temu、Pinterest 上一键抓衣试穿。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://lookposeai.com/zh-cn/">打开 Web 工作室（每日 3 免费积分）</a>
+        <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn">免费安装 Chrome 插件</a>
+        <a class="btn btn-secondary" href="https://www.youtube.com/watch?v=IlGeHdSQ8R0">观看 90 秒实操视频</a>
+        <a class="btn btn-secondary" href="https://github.com/LookPoseAI/lookpose-ai">访问 GitHub 仓库</a>
+      </div>
+      <img class="hero-img" src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/01-hero-promo.png" alt="LookPose AI" />
+    </section>
+
+    <section id="quickstart">
+      <h2>1. 快速上手：三槽位可视化参考工作流</h2>
+      <div class="grid">
+        <div class="card"><h3>第 1 步 · 选择姿势</h3><p>浏览 445+ 纯白底多角度解剖学线稿姿势（正面、3/4 侧、侧面、高/低机位），或上传自定义姿势参考图。</p></div>
+        <div class="card"><h3>第 2 步 · 选择服装与体型</h3><p>从 240+ 穿搭库按类目、颜色、面料、季节筛选，或上传商品图；自由搭配梨形/苹果形/沙漏形/H形/倒三角形 5 种体型与 3 种体格。</p></div>
+        <div class="card"><h3>第 3 步 · 选择模特并生成</h3><p>选用 100+ 棚拍时尚模特（或上传自有模特），切换 AI 生图模型，每次仅消耗 1 积分即可生成风格一致的商业级时尚大片。</p></div>
+      </div>
+    </section>
+
+    <section id="extension">
+      <h2>2. Chrome 插件：跨站一键虚拟试穿</h2>
+      <div class="grid" style="margin-bottom: 18px;">
+        <div class="card">
+          <h3>内置悬停一键抓衣站点</h3>
+          <ul>
+            <li><strong>Amazon</strong>（<code>.com</code>、<code>.co.uk</code>、<code>.co.jp</code>、<code>.de</code>）</li>
+            <li><strong>Temu</strong>（<code>temu.com</code>）</li>
+            <li><strong>Pinterest</strong>（<code>pinterest.com</code>、<code>pinterest.jp</code>）</li>
+          </ul>
+          <p style="margin-top: 10px; margin-bottom: 0;">希望优先适配其他电商平台？<a href="https://github.com/LookPoseAI/lookpose-ai/issues/new?template=site_request.yml">提交网站适配申请</a>。</p>
+        </div>
+        <div class="card">
+          <h3>全网任意服装网站通用抓衣</h3>
+          <ul>
+            <li><strong>区域截衣 (Region Snip)</strong>：从穿搭拼图或灵感图中精准框选单件衣服。</li>
+            <li><strong>右键菜单</strong>：右键任意商品图直接发送到 LookPose 侧边栏。</li>
+            <li><strong>剪贴板粘贴</strong>：按 <code>Cmd/Ctrl+V</code> 直接把截图或复制的衣服贴进试穿槽。</li>
+          </ul>
+          <p style="margin-top: 10px; margin-bottom: 0;">查看完整插件介绍：<a href="https://lookposeai.com/zh-cn/extension/">LookPose AI 插件专题页</a>。</p>
+        </div>
+      </div>
+      <div class="screenshots">
+        <figure>
+          <img src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/05-chrome-amazon-tryon.png" alt="Chrome Extension on Amazon" />
+          <figcaption>在 Amazon 商品页悬停一键抓衣，直接在常驻侧边栏完成虚拟试穿。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/06-chrome-pinterest-tryon.png" alt="Chrome Extension on Pinterest" />
+          <figcaption>在 Pinterest 逛穿搭灵感时框选单件服装即时试穿。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="tools">
+      <h2>3. 共享积分的三款视觉 AI 工具</h2>
+      <div class="grid">
+        <div class="card"><h3><a href="https://lookposeai.com/zh-cn/visual-dna-analyzer/">照片视觉 DNA 解析器</a></h3><p>上传任意参考图，一键生成杂志级风格拆解画板、6 色精准 HEX 色卡与一键复刻提示词。</p></div>
+        <div class="card"><h3><a href="https://lookposeai.com/zh-cn/ai-image-generator/">AI 图像生成器</a></h3><p>支持最多 16 张参考图的自由创作与多图精细视觉编辑。</p></div>
+        <div class="card"><h3><a href="https://lookposeai.com/zh-cn/image-analyzer/">AI 图片解析器</a></h3><p>5–10 秒深度解析艺术风格、构图光影、穿搭单品、美学评分与 Midjourney / FLUX / GPT Image 反推提示词。</p></div>
+      </div>
+    </section>
+
+    <section id="models">
+      <h2>4. AI 生图模型与透明积分规则</h2>
+      <table>
+        <thead>
+          <tr><th>AI 模型</th><th>可用等级</th><th>推荐适用场景</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Google Gemini (Nano Banana)</strong></td><td>免费版 &amp; 付费版</td><td>多参考图下保持人物面部与服装细节高度一致</td></tr>
+          <tr><td><strong>FLUX Kontext Pro</strong></td><td>付费解锁</td><td>高写实杂志光影、精准人体姿势与高清棚拍质感</td></tr>
+          <tr><td><strong>ByteDance Seedream</strong></td><td>付费解锁</td><td>商业电商服装棚拍表现，精准还原面料纹理与自然垂坠感</td></tr>
+          <tr><td><strong>OpenAI GPT Image（最新代）</strong></td><td>付费解锁</td><td>复杂多指令造型控制、目录变体与场景背景精细编辑</td></tr>
+        </tbody>
+      </table>
+      <p style="color: var(--muted); font-size: 14.5px; margin-top: 12px;">每个登录账号每天自动赠送 <strong>3 免费积分</strong>（UTC 午夜刷新，无需绑卡）。一次性 <strong>$3.99 Starter Pack</strong>（15 积分永不过期）即可解锁无水印商业高清成片与全部 4 大模型。查看完整方案：<a href="https://lookposeai.com/zh-cn/pricing/">lookposeai.com/zh-cn/pricing</a>。</p>
+    </section>
+
+    <section id="privacy">
+      <h2>5. 隐私与浏览器插件安全架构</h2>
+      <div class="card">
+        <ul>
+          <li><strong>不申请 <code>&lt;all_urls&gt;</code> 宽泛权限</strong> — 悬停脚本仅运行于明确声明的电商站点，其余网站仅在用户主动触发时生效。</li>
+          <li><strong>零浏览历史与购物车追踪</strong> — 绝不读取您的访问历史、密码或结账页面信息。</li>
+          <li><strong>本地浏览器压缩直传</strong> — 抓取的服装图片先在浏览器本地压缩，再通过 PKCE 安全登录直传至个人私有存储空间。</li>
+        </ul>
+        <p style="margin-top: 12px; margin-bottom: 0;">查看完整法律条款：<a href="https://lookposeai.com/zh-cn/privacy/">lookposeai.com/zh-cn/privacy</a> 或 GitHub 上的 <a href="https://github.com/LookPoseAI/lookpose-ai/blob/main/PRIVACY.md">PRIVACY.md</a>。</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 LookPose AI. 保留所有权利。本站点仅为官方公开文档中心（软件源码为闭源专有）。</span>
+      <span>
+        <a href="https://lookposeai.com/zh-cn/">官网首页</a> ·
+        <a href="https://github.com/LookPoseAI/lookpose-ai/blob/main/CHANGELOG.md">更新日志</a> ·
+        <a href="https://github.com/LookPoseAI/lookpose-ai/issues">问题反馈</a> ·
+        <a href="mailto:hello@lookposeai.com">hello@lookposeai.com</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>

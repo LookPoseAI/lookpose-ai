@@ -4,6 +4,14 @@
   <p><strong>AI Fashion Pose &amp; Outfit Reference Studio + One-Click Chrome Virtual Try-On Extension</strong></p>
 
   <p>
+    <strong>English</strong> ·
+    <a href="README.zh-CN.md">简体中文</a> ·
+    <a href="README.zh-TW.md">繁體中文</a> ·
+    <a href="README.ja.md">日本語</a> ·
+    <a href="README.ko.md">한국어</a>
+  </p>
+
+  <p>
     <a href="https://lookposeai.com/"><img src="https://img.shields.io/badge/Web_Studio-lookposeai.com-111827?style=for-the-badge" alt="Web Studio" /></a>
     <a href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn"><img src="https://img.shields.io/badge/Chrome_Extension-Install_Free-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store" /></a>
     <a href="https://lookposeai.github.io/lookpose-ai/"><img src="https://img.shields.io/badge/Documentation_Hub-GitHub_Pages-059669?style=for-the-badge" alt="Documentation Hub" /></a>

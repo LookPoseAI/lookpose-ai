@@ -3,10 +3,17 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>LookPose AI Documentation Hub — Studio Guide, Chrome Extension &amp; Changelog</title>
+  <title>LookPose AI Documentation Hub — Studio Guide, Chrome Extension & Changelog</title>
   <meta name="description" content="Official user documentation, supported shopping sites, AI model guide, privacy architecture, and changelog for LookPose AI — AI Fashion Pose Studio and Chrome Virtual Try-On Extension." />
-  <meta property="og:title" content="LookPose AI Documentation Hub" />
-  <meta property="og:description" content="Quick start guides, Chrome extension workflows, AI model comparison, privacy disclosures, and release notes for LookPose AI." />
+  <link rel="canonical" href="https://lookposeai.github.io/lookpose-ai/" />
+  <link rel="alternate" hreflang="en" href="https://lookposeai.github.io/lookpose-ai/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://lookposeai.github.io/lookpose-ai/zh-cn/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://lookposeai.github.io/lookpose-ai/zh-tw/" />
+  <link rel="alternate" hreflang="ja" href="https://lookposeai.github.io/lookpose-ai/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://lookposeai.github.io/lookpose-ai/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://lookposeai.github.io/lookpose-ai/" />
+  <meta property="og:title" content="LookPose AI Documentation Hub — Studio Guide, Chrome Extension & Changelog" />
+  <meta property="og:description" content="Official user documentation, supported shopping sites, AI model guide, privacy architecture, and changelog for LookPose AI — AI Fashion Pose Studio and Chrome Virtual Try-On Extension." />
   <meta property="og:image" content="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/01-hero-promo.png" />
   <meta property="og:url" content="https://lookposeai.github.io/lookpose-ai/" />
   <link rel="icon" href="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/logo.png" />
@@ -26,10 +33,10 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      line-height: 1.68;
     }
     a { color: var(--blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
@@ -37,18 +44,18 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(250, 250, 249, 0.9);
+      background: rgba(250, 250, 249, 0.92);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
     .nav-inner {
-      max-width: 1040px;
+      max-width: 1060px;
       margin: 0 auto;
-      padding: 14px 20px;
+      padding: 12px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
     .brand {
@@ -57,41 +64,60 @@
       gap: 10px;
       color: var(--text);
       font-weight: 700;
-      font-size: 16px;
+      font-size: 15.5px;
     }
     .brand img { width: 30px; height: 30px; border-radius: 8px; }
     .nav-links {
       display: flex;
-      gap: 18px;
+      gap: 14px;
       align-items: center;
       flex-wrap: wrap;
-      font-size: 14px;
+      font-size: 13.5px;
     }
     .nav-links a { color: var(--muted); font-weight: 500; }
     .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .lang-bar {
+      display: inline-flex;
+      gap: 4px;
+      background: var(--accent-soft);
+      padding: 3px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-pill {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted) !important;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .lang-pill.active {
+      background: var(--accent);
+      color: #ffffff !important;
+    }
     .btn {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 10px 18px;
+      padding: 9px 17px;
       border-radius: 999px;
       font-weight: 600;
-      font-size: 14px;
+      font-size: 13.5px;
       transition: transform 0.15s ease, opacity 0.15s ease;
     }
     .btn:hover { text-decoration: none; opacity: 0.92; transform: translateY(-1px); }
-    .btn-primary { background: var(--accent); color: #ffffff; }
-    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .btn-primary { background: var(--accent); color: #ffffff !important; }
+    .btn-secondary { background: var(--surface); color: var(--text) !important; border: 1px solid var(--border); }
     .container {
-      max-width: 1040px;
+      max-width: 1060px;
       margin: 0 auto;
-      padding: 40px 20px 72px;
+      padding: 36px 20px 72px;
     }
     .hero {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 20px;
-      padding: 36px 32px;
+      padding: 34px 30px;
       margin-bottom: 32px;
     }
     .badge {
@@ -105,72 +131,26 @@
       border-radius: 999px;
       margin-bottom: 14px;
     }
-    h1 { font-size: clamp(28px, 4vw, 38px); line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.02em; }
-    .lead { color: var(--muted); font-size: 16px; max-width: 760px; margin: 0 0 22px; }
-    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
-    .hero-img {
-      width: 100%;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      display: block;
-    }
-    h2 { font-size: 24px; margin: 40px 0 14px; letter-spacing: -0.015em; }
-    h3 { font-size: 17px; margin: 0 0 8px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 16px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-    }
+    h1 { font-size: clamp(26px, 3.8vw, 36px); line-height: 1.25; margin: 0 0 12px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 15.5px; max-width: 780px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
+    .hero-img { width: 100%; border-radius: 12px; border: 1px solid var(--border); display: block; }
+    h2 { font-size: 22px; margin: 40px 0 14px; letter-spacing: -0.015em; }
+    h3 { font-size: 16.5px; margin: 0 0 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
     .card p { color: var(--muted); font-size: 14.5px; margin: 0 0 12px; }
     .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
     .card li { margin-bottom: 6px; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      font-size: 14.5px;
-    }
-    th, td {
-      text-align: left;
-      padding: 12px 16px;
-      border-bottom: 1px solid var(--border);
-    }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; font-size: 14.5px; }
+    th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--border); }
     th { background: var(--accent-soft); font-weight: 600; }
     tr:last-child td { border-bottom: none; }
-    .screenshots {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 16px;
-    }
-    figure {
-      margin: 0;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
+    .screenshots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    figure { margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
     figure img { width: 100%; display: block; }
     figcaption { padding: 10px 14px; font-size: 13px; color: var(--muted); }
-    footer {
-      border-top: 1px solid var(--border);
-      margin-top: 56px;
-      padding-top: 24px;
-      font-size: 13.5px;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+    footer { border-top: 1px solid var(--border); margin-top: 56px; padding-top: 24px; font-size: 13.5px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
   </style>
 </head>
 <body>
@@ -183,9 +163,10 @@
       <nav class="nav-links">
         <a href="#quickstart">Quick Start</a>
         <a href="#extension">Chrome Extension</a>
-        <a href="#models">Models &amp; Credits</a>
+        <a href="#models">Models & Credits</a>
         <a href="#privacy">Privacy</a>
         <a href="https://github.com/LookPoseAI/lookpose-ai/issues">Support</a>
+        <span class="lang-bar" aria-label="Language"><a class="lang-pill active" href="https://lookposeai.github.io/lookpose-ai/">EN</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/zh-cn/">简中</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/zh-tw/">繁中</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/ja/">日本語</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/ko/">한국어</a></span>
         <a class="btn btn-primary" href="https://lookposeai.com/">Open Web Studio</a>
       </nav>
     </div>
@@ -193,38 +174,24 @@
 
   <main class="container">
     <section class="hero">
-      <span class="badge">Official Documentation &amp; Release Hub · v0.1.0</span>
+      <span class="badge">Official Documentation & Release Hub · v0.1.0</span>
       <h1>LookPose AI User Documentation</h1>
-      <p class="lead">
-        Learn how to combine <strong>445+ multi-angle line-art poses</strong>, <strong>240+ categorized outfits</strong>,
-        <strong>100+ studio models</strong>, and <strong>5 body shapes</strong> in the
-        <a href="https://lookposeai.com/">LookPose AI Web Studio</a> — or pick clothes directly from Amazon, Temu, and Pinterest
-        with our official Chrome Virtual Try-On Extension.
-      </p>
+      <p class="lead">Learn how to combine <strong>445+ multi-angle line-art poses</strong>, <strong>240+ categorized outfits</strong>, <strong>100+ studio models</strong>, and <strong>5 body shapes</strong> in the <a href="https://lookposeai.com/">LookPose AI Web Studio</a> — or pick clothes directly from Amazon, Temu, and Pinterest with our official Chrome Virtual Try-On Extension.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://lookposeai.com/">Launch Web Studio (Free Daily Credits)</a>
         <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn">Install Chrome Extension</a>
         <a class="btn btn-secondary" href="https://www.youtube.com/watch?v=IlGeHdSQ8R0">Watch 90s Walkthrough</a>
         <a class="btn btn-secondary" href="https://github.com/LookPoseAI/lookpose-ai">View GitHub Repo</a>
       </div>
-      <img class="hero-img" src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/01-hero-promo.png" alt="LookPose AI Web Studio and Chrome Extension Overview" />
+      <img class="hero-img" src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/01-hero-promo.png" alt="LookPose AI" />
     </section>
 
     <section id="quickstart">
       <h2>1. Quick Start: 3-Slot Visual Reference Workflow</h2>
       <div class="grid">
-        <div class="card">
-          <h3>Step 1 · Choose a Pose</h3>
-          <p>Browse 445+ multi-angle anatomical line-art poses (front, 3/4, side, high, low) on clean pure-white backgrounds, or upload your own pose reference.</p>
-        </div>
-        <div class="card">
-          <h3>Step 2 · Pick Outfit &amp; Body Type</h3>
-          <p>Select from 240+ outfits filtered by garment type, color, fabric, and season — or upload product photos. Pair with 5 body shapes (Pear, Apple, Hourglass, Rectangle, Inverted Triangle) and 3 builds.</p>
-        </div>
-        <div class="card">
-          <h3>Step 3 · Pick Model &amp; Generate</h3>
-          <p>Choose from 100+ studio fashion models (or upload your own), pick your AI model engine, and generate consistent editorial lookbooks at 1 credit per shot.</p>
-        </div>
+        <div class="card"><h3>Step 1 · Choose a Pose</h3><p>Browse 445+ multi-angle anatomical line-art poses (front, 3/4, side, high, low) on clean pure-white backgrounds, or upload your own pose reference.</p></div>
+        <div class="card"><h3>Step 2 · Pick Outfit &amp; Body Type</h3><p>Select from 240+ outfits filtered by garment type, color, fabric, and season — or upload product photos. Pair with 5 body shapes (Pear, Apple, Hourglass, Rectangle, Inverted Triangle) and 3 builds.</p></div>
+        <div class="card"><h3>Step 3 · Pick Model &amp; Generate</h3><p>Choose from 100+ studio fashion models (or upload your own), pick your AI model engine, and generate consistent editorial lookbooks at 1 credit per shot.</p></div>
       </div>
     </section>
 
@@ -238,7 +205,7 @@
             <li><strong>Temu</strong> (<code>temu.com</code>)</li>
             <li><strong>Pinterest</strong> (<code>pinterest.com</code>, <code>pinterest.jp</code>)</li>
           </ul>
-          <p style="margin-top: 10px;">Want another store added? <a href="https://github.com/LookPoseAI/lookpose-ai/issues/new?template=site_request.yml">Request site support</a>.</p>
+          <p style="margin-top: 10px; margin-bottom: 0;">Want another store added? <a href="https://github.com/LookPoseAI/lookpose-ai/issues/new?template=site_request.yml">Request site support</a>.</p>
         </div>
         <div class="card">
           <h3>Universal Capture on Any Store</h3>
@@ -247,7 +214,7 @@
             <li><strong>Right-Click</strong>: Send any product image directly to the LookPose side panel.</li>
             <li><strong>Clipboard Paste</strong>: Press <code>Cmd/Ctrl+V</code> to paste screenshots or copied garments.</li>
           </ul>
-          <p style="margin-top: 10px;">Explore full details on the <a href="https://lookposeai.com/extension/">Extension Guide</a>.</p>
+          <p style="margin-top: 10px; margin-bottom: 0;">Explore full details on the <a href="https://lookposeai.com/extension/">Extension Guide</a>.</p>
         </div>
       </div>
       <div class="screenshots">
@@ -265,18 +232,9 @@
     <section id="tools">
       <h2>3. Shared-Credit Visual AI Tools</h2>
       <div class="grid">
-        <div class="card">
-          <h3><a href="https://lookposeai.com/visual-dna-analyzer/">Photo Visual DNA Analyzer</a></h3>
-          <p>Drop any reference photo to create an editorial breakdown board, grounded 6-color HEX palette, and reverse-engineered prompt with one-click handoff to recreate.</p>
-        </div>
-        <div class="card">
-          <h3><a href="https://lookposeai.com/ai-image-generator/">AI Image Generator</a></h3>
-          <p>Free-form image generation and multi-reference visual editing supporting up to 16 reference images in a single prompt.</p>
-        </div>
-        <div class="card">
-          <h3><a href="https://lookposeai.com/image-analyzer/">AI Image Analyzer</a></h3>
-          <p>Fast art/photography style classification, composition and lighting breakdown, aesthetic scores, and copy-ready prompts for Midjourney, FLUX, and GPT Image.</p>
-        </div>
+        <div class="card"><h3><a href="https://lookposeai.com/visual-dna-analyzer/">Photo Visual DNA Analyzer</a></h3><p>Drop any reference photo to create an editorial breakdown board, grounded 6-color HEX palette, and reverse-engineered prompt with one-click handoff to recreate.</p></div>
+        <div class="card"><h3><a href="https://lookposeai.com/ai-image-generator/">AI Image Generator</a></h3><p>Free-form image generation and multi-reference visual editing supporting up to 16 reference images in a single prompt.</p></div>
+        <div class="card"><h3><a href="https://lookposeai.com/image-analyzer/">AI Image Analyzer</a></h3><p>Fast art/photography style classification, composition and lighting breakdown, aesthetic scores, and copy-ready prompts for Midjourney, FLUX, and GPT Image.</p></div>
       </div>
     </section>
 
@@ -284,40 +242,16 @@
       <h2>4. AI Models &amp; Transparent Credits</h2>
       <table>
         <thead>
-          <tr>
-            <th>AI Model</th>
-            <th>Tier</th>
-            <th>Recommended Use Case</th>
-          </tr>
+          <tr><th>AI Model</th><th>Tier</th><th>Recommended Use Case</th></tr>
         </thead>
         <tbody>
-          <tr>
-            <td><strong>Google Gemini (Nano Banana)</strong></td>
-            <td>Free &amp; Paid</td>
-            <td>Multi-reference identity and garment consistency across poses</td>
-          </tr>
-          <tr>
-            <td><strong>FLUX Kontext Pro</strong></td>
-            <td>Paid</td>
-            <td>Photorealistic editorial lighting and sharp pose geometry</td>
-          </tr>
-          <tr>
-            <td><strong>ByteDance Seedream</strong></td>
-            <td>Paid</td>
-            <td>Commercial e-commerce apparel drape and fine fabric texture</td>
-          </tr>
-          <tr>
-            <td><strong>OpenAI GPT Image</strong> (latest)</td>
-            <td>Paid</td>
-            <td>Complex styling directives, catalog variations, and scene edits</td>
-          </tr>
+          <tr><td><strong>Google Gemini (Nano Banana)</strong></td><td>Free &amp; Paid</td><td>Multi-reference identity and garment consistency across poses</td></tr>
+          <tr><td><strong>FLUX Kontext Pro</strong></td><td>Paid</td><td>Photorealistic editorial lighting and sharp pose geometry</td></tr>
+          <tr><td><strong>ByteDance Seedream</strong></td><td>Paid</td><td>Commercial e-commerce apparel drape and fine fabric texture</td></tr>
+          <tr><td><strong>OpenAI GPT Image (latest)</strong></td><td>Paid</td><td>Complex styling directives, catalog variations, and scene edits</td></tr>
         </tbody>
       </table>
-      <p style="color: var(--muted); font-size: 14.5px; margin-top: 12px;">
-        Every account includes <strong>3 free daily credits</strong> (resetting at midnight UTC, no credit card required).
-        One-time <strong>$3.99 Starter Pack</strong> (15 non-expiring credits) unlocks watermark-free commercial outputs and all 4 models.
-        See full plans at <a href="https://lookposeai.com/pricing/">lookposeai.com/pricing</a>.
-      </p>
+      <p style="color: var(--muted); font-size: 14.5px; margin-top: 12px;">Every account includes <strong>3 free daily credits</strong> (resetting at midnight UTC, no credit card required). One-time <strong>$3.99 Starter Pack</strong> (15 non-expiring credits) unlocks watermark-free commercial outputs and all 4 models. See full plans at <a href="https://lookposeai.com/pricing/">lookposeai.com/pricing</a>.</p>
     </section>
 
     <section id="privacy">
@@ -328,10 +262,7 @@
           <li><strong>Zero browsing history or cart tracking</strong> — we never read visited URLs, passwords, or checkout data.</li>
           <li><strong>Local browser compression</strong> — captured garment images are compressed locally before uploading directly to your private storage via PKCE authentication.</li>
         </ul>
-        <p style="margin-top: 12px; margin-bottom: 0;">
-          Read the full legal policy at <a href="https://lookposeai.com/privacy/">lookposeai.com/privacy</a> or view
-          <a href="https://github.com/LookPoseAI/lookpose-ai/blob/main/PRIVACY.md">PRIVACY.md</a> on GitHub.
-        </p>
+        <p style="margin-top: 12px; margin-bottom: 0;">Read the full legal policy at <a href="https://lookposeai.com/privacy/">lookposeai.com/privacy</a> or view <a href="https://github.com/LookPoseAI/lookpose-ai/blob/main/PRIVACY.md">PRIVACY.md</a> on GitHub.</p>
       </div>
     </section>
 

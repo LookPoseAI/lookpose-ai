@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LookPose AI 日本語ドキュメントハブ — スタジオガイド・Chrome 拡張・更新履歴</title>
+  <meta name="description" content="LookPose AI 公式日本語ドキュメント。445+ マルチ角度ポーズ、5体型、Amazon/Temu/Pinterest 対応 Chrome バーチャル試着拡張機能、4大 AI モデルとプライバシー設計を解説。" />
+  <link rel="canonical" href="https://lookposeai.github.io/lookpose-ai/ja/" />
+  <link rel="alternate" hreflang="en" href="https://lookposeai.github.io/lookpose-ai/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://lookposeai.github.io/lookpose-ai/zh-cn/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://lookposeai.github.io/lookpose-ai/zh-tw/" />
+  <link rel="alternate" hreflang="ja" href="https://lookposeai.github.io/lookpose-ai/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://lookposeai.github.io/lookpose-ai/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://lookposeai.github.io/lookpose-ai/" />
+  <meta property="og:title" content="LookPose AI 日本語ドキュメントハブ — スタジオガイド・Chrome 拡張・更新履歴" />
+  <meta property="og:description" content="LookPose AI 公式日本語ドキュメント。445+ マルチ角度ポーズ、5体型、Amazon/Temu/Pinterest 対応 Chrome バーチャル試着拡張機能、4大 AI モデルとプライバシー設計を解説。" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/01-hero-promo.png" />
+  <meta property="og:url" content="https://lookposeai.github.io/lookpose-ai/ja/" />
+  <link rel="icon" href="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/logo.png" />
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --border: #e7e5e4;
+      --text: #1c1917;
+      --muted: #57534e;
+      --accent: #111827;
+      --accent-soft: #f5f5f4;
+      --blue: #2563eb;
+      --emerald: #059669;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans SC", "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 250, 249, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 15.5px;
+    }
+    .brand img { width: 30px; height: 30px; border-radius: 8px; }
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+    }
+    .nav-links a { color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .lang-bar {
+      display: inline-flex;
+      gap: 4px;
+      background: var(--accent-soft);
+      padding: 3px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-pill {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted) !important;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .lang-pill.active {
+      background: var(--accent);
+      color: #ffffff !important;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 17px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 13.5px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { text-decoration: none; opacity: 0.92; transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #ffffff !important; }
+    .btn-secondary { background: var(--surface); color: var(--text) !important; border: 1px solid var(--border); }
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 34px 30px;
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--emerald);
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(26px, 3.8vw, 36px); line-height: 1.25; margin: 0 0 12px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 15.5px; max-width: 780px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
+    .hero-img { width: 100%; border-radius: 12px; border: 1px solid var(--border); display: block; }
+    h2 { font-size: 22px; margin: 40px 0 14px; letter-spacing: -0.015em; }
+    h3 { font-size: 16.5px; margin: 0 0 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+    .card p { color: var(--muted); font-size: 14.5px; margin: 0 0 12px; }
+    .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
+    .card li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; font-size: 14.5px; }
+    th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--border); }
+    th { background: var(--accent-soft); font-weight: 600; }
+    tr:last-child td { border-bottom: none; }
+    .screenshots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    figure { margin: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    figure img { width: 100%; display: block; }
+    figcaption { padding: 10px 14px; font-size: 13px; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); margin-top: 56px; padding-top: 24px; font-size: 13.5px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="https://lookposeai.github.io/lookpose-ai/ja/">
+        <img src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/logo.png" alt="LookPose AI" />
+        <span>LookPose AI ドキュメント</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#quickstart">クイックスタート</a>
+        <a href="#extension">Chrome 拡張</a>
+        <a href="#models">モデル＆料金</a>
+        <a href="#privacy">プライバシー</a>
+        <a href="https://github.com/LookPoseAI/lookpose-ai/issues">サポート</a>
+        <span class="lang-bar" aria-label="Language"><a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/">EN</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/zh-cn/">简中</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/zh-tw/">繁中</a> <a class="lang-pill active" href="https://lookposeai.github.io/lookpose-ai/ja/">日本語</a> <a class="lang-pill" href="https://lookposeai.github.io/lookpose-ai/ko/">한국어</a></span>
+        <a class="btn btn-primary" href="https://lookposeai.com/ja/">Web スタジオを開く</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">公式ドキュメント＆リリースハブ · v0.1.0</span>
+      <h1>LookPose AI 公式ユーザーガイド</h1>
+      <p class="lead"><a href="https://lookposeai.com/ja/">LookPose AI Web スタジオ</a> で <strong>445+ マルチ角度ラインアートポーズ</strong>・<strong>240+ カテゴリ別コーデ</strong>・<strong>100+ モデル</strong>・<strong>5つの体型</strong> を組み合わせる方法と、Amazon・Temu・Pinterest で即試着できる Chrome 拡張機能の使い方を解説します。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://lookposeai.com/ja/">Web スタジオを起動（毎日3クレジット無料）</a>
+        <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn">Chrome 拡張を無料インストール</a>
+        <a class="btn btn-secondary" href="https://www.youtube.com/watch?v=IlGeHdSQ8R0">90秒デモ動画を視聴</a>
+        <a class="btn btn-secondary" href="https://github.com/LookPoseAI/lookpose-ai">GitHub リポジトリを見る</a>
+      </div>
+      <img class="hero-img" src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/01-hero-promo.png" alt="LookPose AI" />
+    </section>
+
+    <section id="quickstart">
+      <h2>1. クイックスタート：3スロット視覚リファレンス制作</h2>
+      <div class="grid">
+        <div class="card"><h3>Step 1 · ポーズを選ぶ</h3><p>純白背景の 445+ マルチ角度ラインアートポーズ（正面・3/4・横・ハイ・ロー）から選択、または独自のポーズ写真をアップロード。</p></div>
+        <div class="card"><h3>Step 2 · 衣装と体型を選ぶ</h3><p>アイテム・色・素材・季節別に選べる 240+ コーデ、または手持ちの商品写真を使用。5体型（洋ナシ・リンゴ・砂時計・H型・逆三角形）× 3体格で調整可能。</p></div>
+        <div class="card"><h3>Step 3 · モデルを選んで生成</h3><p>100+ ファッションモデル（または独自モデル）を選び、AI エンジンを切り替えて 1 クレジットで一貫性の高いルックブックを生成。</p></div>
+      </div>
+    </section>
+
+    <section id="extension">
+      <h2>2. Chrome 拡張機能：ECサイトでワンクリック仮想試着</h2>
+      <div class="grid" style="margin-bottom: 18px;">
+        <div class="card">
+          <h3>ホバー取得ネイティブ対応サイト</h3>
+          <ul>
+            <li><strong>Amazon</strong>（<code>.com</code>、<code>.co.uk</code>、<code>.co.jp</code>、<code>.de</code>）</li>
+            <li><strong>Temu</strong>（<code>temu.com</code>）</li>
+            <li><strong>Pinterest</strong>（<code>pinterest.com</code>、<code>pinterest.jp</code>）</li>
+          </ul>
+          <p style="margin-top: 10px; margin-bottom: 0;">他の EC サイトの対応をご希望ですか？<a href="https://github.com/LookPoseAI/lookpose-ai/issues/new?template=site_request.yml">サイト対応をリクエスト</a>。</p>
+        </div>
+        <div class="card">
+          <h3>すべてのファッションサイトで使える汎用キャプチャ</h3>
+          <ul>
+            <li><strong>範囲切り抜き (Region Snip)</strong>：コーデまとめ画像から特定の1着だけをドラッグして切り抜き。</li>
+            <li><strong>右クリックメニュー</strong>：任意の商品画像を右クリックしてサイドパネルへ即送信。</li>
+            <li><strong>クリップボード貼り付け</strong>：<code>Cmd/Ctrl+V</code> でコピーした画像やスクショを直接貼り付け。</li>
+          </ul>
+          <p style="margin-top: 10px; margin-bottom: 0;">拡張機能の詳細は <a href="https://lookposeai.com/ja/extension/">Chrome 拡張機能ガイド</a> をご覧ください。</p>
+        </div>
+      </div>
+      <div class="screenshots">
+        <figure>
+          <img src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/05-chrome-amazon-tryon.png" alt="Chrome Extension on Amazon" />
+          <figcaption>Amazon の商品ページ上でワンクリック取得し、サイドパネルで即試着。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://raw.githubusercontent.com/LookPoseAI/lookpose-ai/main/assets/06-chrome-pinterest-tryon.png" alt="Chrome Extension on Pinterest" />
+          <figcaption>Pinterest のコーデ画像から範囲切り抜きで瞬時にバーチャル試着。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="tools">
+      <h2>3. クレジット共通の3つのビジュアル AI ツール</h2>
+      <div class="grid">
+        <div class="card"><h3><a href="https://lookposeai.com/ja/visual-dna-analyzer/">Photo Visual DNA Analyzer</a></h3><p>参照写真からエディトリアル分解ボード、6色 HEX カラーパレット、再現用リバースプロンプトを自動生成。</p></div>
+        <div class="card"><h3><a href="https://lookposeai.com/ja/ai-image-generator/">AI Image Generator</a></h3><p>最大16枚の参照画像に対応した自由生成・マルチリファレンス画像編集ツール。</p></div>
+        <div class="card"><h3><a href="https://lookposeai.com/ja/image-analyzer/">AI Image Analyzer</a></h3><p>スタイル分類・構図/ライティング分析・審美スコア・Midjourney / FLUX / GPT Image プロンプトを高速抽出。</p></div>
+      </div>
+    </section>
+
+    <section id="models">
+      <h2>4. AI 生成モデルと明快なクレジット体系</h2>
+      <table>
+        <thead>
+          <tr><th>AI モデル</th><th>対象プラン</th><th>おすすめの用途</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Google Gemini (Nano Banana)</strong></td><td>無料＆有料</td><td>マルチリファレンスでの顔・衣装の一貫性が高いルックブック制作</td></tr>
+          <tr><td><strong>FLUX Kontext Pro</strong></td><td>有料プラン</td><td>フォトリアルなエディトリアル照明と精密なポーズ再現</td></tr>
+          <tr><td><strong>ByteDance Seedream</strong></td><td>有料プラン</td><td>EC 向けアパレル表現、繊細な生地感・ドレープ描写</td></tr>
+          <tr><td><strong>OpenAI GPT Image（最新世代）</strong></td><td>有料プラン</td><td>複雑なスタイリング指示、カタログ展開・背景アレンジ</td></tr>
+        </tbody>
+      </table>
+      <p style="color: var(--muted); font-size: 14.5px; margin-top: 12px;">全アカウントに<strong>毎日3クレジット無料</strong>（UTC 0時リセット・カード不要）。買い切り <strong>$3.99 Starter Pack</strong>（15クレジット・無期限）で透かしなし商用出力と全4モデルを解放できます。料金詳細：<a href="https://lookposeai.com/ja/pricing/">lookposeai.com/ja/pricing</a>。</p>
+    </section>
+
+    <section id="privacy">
+      <h2>5. プライバシーと拡張機能セキュリティ設計</h2>
+      <div class="card">
+        <ul>
+          <li><strong>広範な <code>&lt;all_urls&gt;</code> 権限は不使用</strong> — ホバー機能は明示した EC ドメインのみで動作し、他サイトではユーザー操作時のみ起動します。</li>
+          <li><strong>閲覧履歴・カート情報の収集ゼロ</strong> — 訪問 URL、パスワード、決済ページを一切読み取りません。</li>
+          <li><strong>ブラウザ内ローカル圧縮</strong> — 選択した衣装画像はローカル圧縮後、PKCE 認証経由でプライベート領域へ直接アップロードされます。</li>
+        </ul>
+        <p style="margin-top: 12px; margin-bottom: 0;">プライバシーポリシー全文：<a href="https://lookposeai.com/ja/privacy/">lookposeai.com/ja/privacy</a> / GitHub：<a href="https://github.com/LookPoseAI/lookpose-ai/blob/main/PRIVACY.md">PRIVACY.md</a>。</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 LookPose AI. All Rights Reserved. 本サイトは公式公開ドキュメント専用です（ソフトウェアはクローズドソースです）。</span>
+      <span>
+        <a href="https://lookposeai.com/ja/">公式サイト</a> ·
+        <a href="https://github.com/LookPoseAI/lookpose-ai/blob/main/CHANGELOG.md">更新履歴</a> ·
+        <a href="https://github.com/LookPoseAI/lookpose-ai/issues">Issue サポート</a> ·
+        <a href="mailto:hello@lookposeai.com">hello@lookposeai.com</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>
