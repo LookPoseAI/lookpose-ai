@@ -1,0 +1,171 @@
+name: Notify Feishu on Issues
+
+on:
+  issues:
+    types: [opened, reopened]
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      test_note:
+        description: Optional test message
+        required: false
+        default: "GitHub Issues -> Feishu notification test"
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    # Skip self-comments from the LookPoseAI maintainer account
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event_name == 'issues' ||
+      (github.event_name == 'issue_comment' && github.event.comment.user.login != 'LookPoseAI')
+    steps:
+      - name: Send Feishu interactive card
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_ACTION: ${{ github.event.action }}
+          REPO_NAME: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          ISSUE_LABELS: ${{ join(github.event.issue.labels.*.name, ', ') }}
+          COMMENT_URL: ${{ github.event.comment.html_url }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          COMMENT_USER: ${{ github.event.comment.user.login }}
+          TEST_NOTE: ${{ github.event.inputs.test_note }}
+        run: |
+          node <<'NODE'
+          const crypto = require("node:crypto");
+
+          const webhookUrl = (process.env.FEISHU_WEBHOOK_URL || "").trim();
+          if (!webhookUrl) {
+            console.error("FEISHU_WEBHOOK_URL secret is not configured.");
+            process.exit(1);
+          }
+
+          function formatBeijingTime() {
+            const shifted = new Date(Date.now() + 8 * 60 * 60 * 1000);
+            const iso = shifted.toISOString();
+            return `${iso.slice(0, 10)} ${iso.slice(11, 19)} (UTC+8)`;
+          }
+
+          function truncate(text, max = 380) {
+            const cleaned = (text || "").replace(/\r\n/g, "\n").trim();
+            if (!cleaned) return "(无正文内容)";
+            return cleaned.length > max ? `${cleaned.slice(0, max - 1)}…` : cleaned;
+          }
+
+          const eventName = process.env.EVENT_NAME;
+          const repo = process.env.REPO_NAME;
+          let title = "";
+          let template = "blue";
+          let targetUrl = `https://github.com/${repo}/issues`;
+          let lines = [];
+
+          if (eventName === "workflow_dispatch") {
+            title = "GitHub Issues 飞书通知测试成功";
+            template = "green";
+            lines = [
+              `**仓库**：${repo}`,
+              `**说明**：${process.env.TEST_NOTE || "GitHub Issues -> Feishu notification test"}`,
+              `**状态**：后续有新用户提交 Bug / 网站适配申请 / 功能建议或评论时，将自动推送到此群。`,
+            ];
+          } else if (eventName === "issue_comment") {
+            const num = process.env.ISSUE_NUMBER;
+            const author = process.env.COMMENT_USER || "unknown";
+            targetUrl = process.env.COMMENT_URL || process.env.ISSUE_URL || targetUrl;
+            title = `GitHub Issue #${num} 收到新回复`;
+            template = "turquoise";
+            lines = [
+              `**标题**：${process.env.ISSUE_TITLE || ""}`,
+              `**回复者**：@${author}`,
+              `**回复内容**：\n${truncate(process.env.COMMENT_BODY, 380)}`,
+              `**链接**：[点击前往 GitHub 查看](${targetUrl})`,
+            ];
+          } else {
+            const num = process.env.ISSUE_NUMBER;
+            const action = process.env.EVENT_ACTION === "reopened" ? "重新打开" : "新增反馈";
+            const author = process.env.ISSUE_USER || "unknown";
+            const labels = (process.env.ISSUE_LABELS || "").trim();
+            targetUrl = process.env.ISSUE_URL || targetUrl;
+            const isBug = /\bbug\b/i.test(labels) || /\[bug\]/i.test(process.env.ISSUE_TITLE || "");
+            template = isBug ? "orange" : "blue";
+            title = `GitHub Issue #${num} ${action}`;
+            lines = [
+              `**标题**：${process.env.ISSUE_TITLE || ""}`,
+              `**提交者**：@${author}`,
+              labels ? `**标签**：${labels}` : "",
+              `**内容摘要**：\n${truncate(process.env.ISSUE_BODY, 420)}`,
+              `**链接**：[点击前往 GitHub 查看](${targetUrl})`,
+            ].filter(Boolean);
+          }
+
+          const payload = {
+            msg_type: "interactive",
+            card: {
+              config: {
+                wide_screen_mode: true,
+                enable_forward: true,
+              },
+              header: {
+                template,
+                title: {
+                  tag: "plain_text",
+                  content: `[GitHub] ${title}`,
+                },
+              },
+              elements: [
+                {
+                  tag: "div",
+                  text: {
+                    tag: "lark_md",
+                    content: lines.join("\n"),
+                  },
+                },
+                { tag: "hr" },
+                {
+                  tag: "note",
+                  elements: [
+                    {
+                      tag: "plain_text",
+                      content: `LookPose AI · ${repo} · ${formatBeijingTime()}`,
+                    },
+                  ],
+                },
+              ],
+            },
+          };
+
+          const secret = (process.env.FEISHU_WEBHOOK_SECRET || "").trim();
+          if (secret) {
+            const timestamp = String(Math.floor(Date.now() / 1000));
+            const sign = crypto
+              .createHmac("sha256", `${timestamp}\n${secret}`)
+              .update("")
+              .digest("base64");
+            payload.timestamp = timestamp;
+            payload.sign = sign;
+          }
+
+          (async () => {
+            const res = await fetch(webhookUrl, {
+              method: "POST",
+              headers: { "content-type": "application/json" },
+              body: JSON.stringify(payload),
+            });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok || (typeof data.code === "number" && data.code !== 0)) {
+              console.error("Feishu webhook failed:", res.status, JSON.stringify(data));
+              process.exit(1);
+            }
+            console.log("Feishu notification delivered successfully.");
+          })();
+          NODE
