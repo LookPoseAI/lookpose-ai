@@ -1,0 +1,31 @@
+name: Feature Request
+description: Suggest a new pose, body type, styling control, or Chrome extension workflow
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature Area
+      options:
+        - Web Studio (Poses / Outfits / Models / Body Types)
+        - Chrome Extension
+        - Visual AI Tools (Visual DNA / Generator / Analyzer)
+        - Exports & E-Commerce Workflow
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow problem would this solve?
+      description: Tell us what you are trying to create and what feels slow or missing today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested solution
+      description: Describe how you would like this feature to work.
+    validations:
+      required: false

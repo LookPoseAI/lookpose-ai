@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: LookPose AI Web Studio
+    url: https://lookposeai.com/
+    about: Open the Web Studio (3 free daily credits, no credit card required)
+  - name: Chrome Web Store — LookPose AI Extension
+    url: https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn
+    about: Install or update the official LookPose AI Chrome Extension
+  - name: Online Documentation Hub
+    url: https://lookposeai.github.io/lookpose-ai/
+    about: Read quick start guides, supported sites, model guides, and privacy documentation
+  - name: Direct Email Support
+    url: mailto:hello@lookposeai.com
+    about: Contact hello@lookposeai.com for billing, account, or private support inquiries

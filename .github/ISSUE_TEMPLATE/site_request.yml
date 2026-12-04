@@ -1,0 +1,27 @@
+name: E-Commerce Site Support Request
+description: Request first-class one-click hover-to-pick support for a shopping or inspiration site
+title: "[Site Support]: "
+labels: ["site-request"]
+body:
+  - type: input
+    id: site_name
+    attributes:
+      label: Website / Store Name
+      placeholder: e.g. Zara, ASOS, SSENSE, SHEIN, Farfetch, Shopify store
+    validations:
+      required: true
+  - type: input
+    id: sample_url
+    attributes:
+      label: Example Product Page URL
+      description: Share one public product page URL so we can test garment image extraction.
+      placeholder: https://example.com/product/...
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Current workaround or notes
+      description: Does Region Snip or Right-Click currently work on this site? Any details help!
+    validations:
+      required: false

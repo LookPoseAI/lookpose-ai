@@ -1,0 +1,39 @@
+name: Bug Report
+description: Report an issue with the LookPose AI Web Studio or Chrome Extension
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did the issue happen?
+      options:
+        - Chrome Extension (Side Panel / Hover Picker / Snip)
+        - Web Studio (lookposeai.com)
+        - Photo Visual DNA Analyzer
+        - AI Image Generator
+        - AI Image Analyzer
+        - Account / Sign-in / Credits
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & OS
+      placeholder: e.g. Chrome 131 on macOS 15, Edge on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Please describe the issue and steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: false
