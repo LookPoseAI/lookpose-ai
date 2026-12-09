@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="LookPose AI Logo" width="80" height="80" />
   <h1>LookPose AI — 공식 문서, 업데이트 로그 및 지원 센터</h1>
-  <p><strong>AI 패션 포즈 &amp; 코디 레퍼런스 스튜디오 + Chrome 원클릭 가상 피팅 확장 프로그램</strong></p>
+  <p><strong>AI 패션 포즈 &amp; 코디 레퍼런스 스튜디오 + Chrome &amp; Edge 원클릭 가상 피팅 확장 프로그램</strong></p>
 
   <p>
     <a href="README.md">English</a> ·
@@ -14,6 +14,7 @@
   <p>
     <a href="https://lookposeai.com/ko/"><img src="https://img.shields.io/badge/Web_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-lookposeai.com-111827?style=for-the-badge" alt="Web 스튜디오" /></a>
     <a href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn"><img src="https://img.shields.io/badge/Chrome_%ED%99%95%EC%9E%A5_%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%AC%B4%EB%A3%8C_%EC%84%A4%EC%B9%98-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome 웹 스토어" /></a>
+    <a href="https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld"><img src="https://img.shields.io/badge/Edge_%ED%99%95%EC%9E%A5_%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%AC%B4%EB%A3%8C_%EC%84%A4%EC%B9%98-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Microsoft Edge 애드온" /></a>
     <a href="https://lookposeai.github.io/lookpose-ai/ko/"><img src="https://img.shields.io/badge/%EC%98%A8%EB%9D%BC%EC%9D%B8_%EB%AC%B8%EC%84%9C_%ED%97%88%EB%B8%8C-GitHub_Pages-059669?style=for-the-badge" alt="문서 허브" /></a>
     <a href="https://www.youtube.com/watch?v=IlGeHdSQ8R0"><img src="https://img.shields.io/badge/%EB%8D%B0%EB%AA%A8_%EC%98%81%EC%83%81-YouTube-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube 데모 영상" /></a>
   </p>
@@ -41,7 +42,7 @@
 
 ## LookPose AI 소개
 
-**LookPose AI**는 복잡한 텍스트 프롬프트 시행착오를 **포즈 + 의상 + 모델 3슬롯 시각 레퍼런스 워크플로우**로 대체합니다. 웹 스튜디오 **[lookposeai.com/ko](https://lookposeai.com/ko/)** 와 **[Chrome 가상 피팅 확장 프로그램](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)** 에서 일관된 상업용 패션 룩북과 가상 피팅 이미지를 빠르게 제작하세요.
+**LookPose AI**는 복잡한 텍스트 프롬프트 시행착오를 **포즈 + 의상 + 모델 3슬롯 시각 레퍼런스 워크플로우**로 대체합니다. 웹 스튜디오 **[lookposeai.com/ko](https://lookposeai.com/ko/)** 와 브라우저 확장 프로그램(**[Chrome 웹 스토어](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)** / **[Microsoft Edge 애드온](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)**)에서 일관된 상업용 패션 룩북과 가상 피팅 이미지를 빠르게 제작하세요.
 
 ### 1. Web 스튜디오 — 시각 레퍼런스 룩북 워크벤치
 - **445+ 다각도 라인아트 포즈 라이브러리**: 98개 기본 패션 포즈 × 최대 5개 카메라 앵글(정면·3/4·측면·하이·로우)을 순백색 배경 선화로 제공해 야외 및 에디토리얼 장면의 배경 오염을 방지합니다.

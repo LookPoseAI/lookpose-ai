@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="LookPose AI Logo" width="80" height="80" />
   <h1>LookPose AI — Official Documentation, Changelog &amp; Support</h1>
-  <p><strong>AI Fashion Pose &amp; Outfit Reference Studio + One-Click Chrome Virtual Try-On Extension</strong></p>
+  <p><strong>AI Fashion Pose &amp; Outfit Reference Studio + One-Click Chrome &amp; Edge Virtual Try-On Extension</strong></p>
 
   <p>
     <strong>English</strong> ·
@@ -14,6 +14,7 @@
   <p>
     <a href="https://lookposeai.com/"><img src="https://img.shields.io/badge/Web_Studio-lookposeai.com-111827?style=for-the-badge" alt="Web Studio" /></a>
     <a href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn"><img src="https://img.shields.io/badge/Chrome_Extension-Install_Free-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store" /></a>
+    <a href="https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld"><img src="https://img.shields.io/badge/Edge_Extension-Install_Free-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Microsoft Edge Add-ons" /></a>
     <a href="https://lookposeai.github.io/lookpose-ai/"><img src="https://img.shields.io/badge/Documentation_Hub-GitHub_Pages-059669?style=for-the-badge" alt="Documentation Hub" /></a>
     <a href="https://www.youtube.com/watch?v=IlGeHdSQ8R0"><img src="https://img.shields.io/badge/Demo_Video-YouTube-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Demo" /></a>
   </p>
@@ -41,7 +42,7 @@ Click below to watch the full narrated walkthrough of the Web Studio, 445+ multi
 
 ## What Is LookPose AI?
 
-**LookPose AI** replaces trial-and-error text prompting with a **3-slot visual reference studio** (**Pose + Outfit + Model**) — available both on the web at **[lookposeai.com](https://lookposeai.com/)** and directly inside your browser via the **[LookPose AI Chrome Extension](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)**.
+**LookPose AI** replaces trial-and-error text prompting with a **3-slot visual reference studio** (**Pose + Outfit + Model**) — available both on the web at **[lookposeai.com](https://lookposeai.com/)** and directly inside your browser via the official LookPose AI Extension on **[Chrome Web Store](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)** and **[Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)**.
 
 ### 1. Web Studio — Visual Reference Lookbook Workbench
 - **445+ Multi-Angle Anatomical Line-Art Poses** (98 base poses across up to 5 camera angles: front, 3/4, side, high, low) rendered on clean pure-white canvases so studio backgrounds never bleed into your generated scenes.

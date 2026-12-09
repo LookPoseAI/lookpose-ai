@@ -1,6 +1,13 @@
 # Changelog
 
-All notable public releases for **LookPose AI** (Web Studio, Visual AI Tools, and Chrome Extension) are documented here.
+All notable public releases for **LookPose AI** (Web Studio, Visual AI Tools, and Chrome / Edge Extension) are documented here.
+
+---
+
+## [v0.1.0 — Microsoft Edge Add-ons Release] — 2026-12-09
+
+### Microsoft Edge Extension (Live on Microsoft Edge Add-ons)
+- Officially launched **[LookPose AI — Visual Fashion Try-On](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)** on Microsoft Edge Add-ons (`Manifest V3`, native Edge Side Panel, synced with your LookPose AI account via PKCE Bearer authentication).
 
 ---
 

@@ -6,6 +6,9 @@ contact_links:
   - name: Chrome Web Store — LookPose AI Extension
     url: https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn
     about: Install or update the official LookPose AI Chrome Extension
+  - name: Microsoft Edge Add-ons — LookPose AI Extension
+    url: https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld
+    about: Install or update the official LookPose AI Microsoft Edge Extension
   - name: Online Documentation Hub
     url: https://lookposeai.github.io/lookpose-ai/
     about: Read quick start guides, supported sites, model guides, and privacy documentation

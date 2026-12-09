@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="LookPose AI Logo" width="80" height="80" />
   <h1>LookPose AI — 官方文件、更新日誌與用戶回饋中心</h1>
-  <p><strong>AI 時尚姿勢與穿搭參考工作室 + Chrome 一鍵跨站虛擬試穿擴充功能</strong></p>
+  <p><strong>AI 時尚姿勢與穿搭參考工作室 + Chrome &amp; Edge 一鍵跨站虛擬試穿擴充功能</strong></p>
 
   <p>
     <a href="README.md">English</a> ·
@@ -14,6 +14,7 @@
   <p>
     <a href="https://lookposeai.com/zh-tw/"><img src="https://img.shields.io/badge/Web_%E5%B7%A5%E4%BD%9C%E5%AE%A4-lookposeai.com-111827?style=for-the-badge" alt="Web 工作室" /></a>
     <a href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn"><img src="https://img.shields.io/badge/Chrome_%E6%93%B4%E5%85%85%E5%8A%9F%E8%83%BD-%E5%85%8D%E8%B2%BB%E5%AE%89%E8%A3%9D-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome 線上應用程式商店" /></a>
+    <a href="https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld"><img src="https://img.shields.io/badge/Edge_%E6%93%B4%E5%85%85%E5%8A%9F%E8%83%BD-%E5%85%8D%E8%B2%BB%E5%AE%89%E8%A3%9D-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Microsoft Edge 附加元件" /></a>
     <a href="https://lookposeai.github.io/lookpose-ai/zh-tw/"><img src="https://img.shields.io/badge/%E7%B7%9A%E4%B8%8A%E6%96%87%E4%BB%B6%E7%AB%99-GitHub_Pages-059669?style=for-the-badge" alt="線上文件站" /></a>
     <a href="https://www.youtube.com/watch?v=IlGeHdSQ8R0"><img src="https://img.shields.io/badge/%E7%A4%BA%E7%AF%84%E5%BD%B1%E7%89%87-YouTube-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube 示範影片" /></a>
   </p>
@@ -41,7 +42,7 @@
 
 ## 什麼是 LookPose AI？
 
-**LookPose AI** 以直覺的 **「姿勢 + 服裝 + 模特兒」三槽位視覺參考工作流程** 取代反覆猜詞寫 Prompt，讓時尚品牌、電商賣家、造型師與創作者都能在網頁端 **[lookposeai.com/zh-tw](https://lookposeai.com/zh-tw/)** 或 **[LookPose AI Chrome 擴充功能](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)** 中快速產出高度一致的商業級時尚大片與虛擬試穿效果。
+**LookPose AI** 以直覺的 **「姿勢 + 服裝 + 模特兒」三槽位視覺參考工作流程** 取代反覆猜詞寫 Prompt，讓時尚品牌、電商賣家、造型師與創作者都能在網頁端 **[lookposeai.com/zh-tw](https://lookposeai.com/zh-tw/)** 或瀏覽器擴充功能（**[Chrome 線上應用程式商店](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)** / **[Microsoft Edge 附加元件](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)**）中快速產出高度一致的商業級時尚大片與虛擬試穿效果。
 
 ### 1. Web 工作室 — 視覺化時尚參考工作台
 - **445+ 多角度解剖學線稿姿勢庫**：98 組基礎時尚姿勢 × 多達 5 種鏡位角度（正面、3/4 側、側面、高角度、低角度），全部採用純白底乾淨線稿，避免灰棚背景干擾戶外或雜誌情境。
