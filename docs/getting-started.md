@@ -1,6 +1,6 @@
 # Getting Started with LookPose AI
 
-This guide covers both the **[Web Studio](https://lookposeai.com/)** and the **[Chrome & Edge Virtual Try-On Extension](https://lookposeai.com/extension/)** ([Chrome Web Store](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)).
+This guide covers both the **[Web Studio](https://lookposeai.com/)** and the **[Chrome, Edge & Firefox Virtual Try-On Extension](https://lookposeai.com/extension/)** ([Chrome Web Store](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/)).
 
 ---
 
@@ -16,9 +16,9 @@ This guide covers both the **[Web Studio](https://lookposeai.com/)** and the **[
 
 ---
 
-## Option B: Chrome & Edge Extension (Try On While Browsing)
+## Option B: Chrome, Edge & Firefox Extension (Try On While Browsing)
 
-1. **Install the extension** from the [Chrome Web Store](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn) or [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld).
+1. **Install the extension** from the [Chrome Web Store](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn), [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld), or [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/).
 2. **Pin LookPose AI** to your Chrome toolbar and click the icon to open the **persistent Side Panel**.
 3. **Connect your account** via one-click sign-in on `lookposeai.com` (PKCE secure auth).
 4. **Pick any garment** on Amazon, Temu, Pinterest, or any shopping site using:

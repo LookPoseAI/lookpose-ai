@@ -9,6 +9,9 @@ contact_links:
   - name: Microsoft Edge Add-ons — LookPose AI Extension
     url: https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld
     about: Install or update the official LookPose AI Microsoft Edge Extension
+  - name: Firefox Add-ons (AMO) — LookPose AI Extension
+    url: https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/
+    about: Install or update the official LookPose AI Firefox Add-on
   - name: Online Documentation Hub
     url: https://lookposeai.github.io/lookpose-ai/
     about: Read quick start guides, supported sites, model guides, and privacy documentation

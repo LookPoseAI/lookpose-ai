@@ -1,6 +1,13 @@
 # Changelog
 
-All notable public releases for **LookPose AI** (Web Studio, Visual AI Tools, and Chrome / Edge Extension) are documented here.
+All notable public releases for **LookPose AI** (Web Studio, Visual AI Tools, and Chrome / Edge / Firefox Extension) are documented here.
+
+---
+
+## [v0.1.0 — Firefox Add-ons Release] — 2026-12-11
+
+### Mozilla Firefox Extension (Live on Firefox Add-ons / AMO)
+- Officially launched **[LookPose AI — Visual Fashion Try-On](https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/)** on Mozilla Firefox Add-ons (`Manifest V3`, native Firefox `sidebar_action`, zero-extra-permission page image capture, and Bearer-Only PKCE authentication).
 
 ---
 

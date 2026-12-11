@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="LookPose AI Logo" width="80" height="80" />
   <h1>LookPose AI — 公式ドキュメント・更新履歴・サポート</h1>
-  <p><strong>AIファッションポーズ＆コーデ参照スタジオ + Chrome &amp; Edge ワンクリックバーチャル試着拡張機能</strong></p>
+  <p><strong>AIファッションポーズ＆コーデ参照スタジオ + Chrome・Edge・Firefox ワンクリックバーチャル試着拡張機能</strong></p>
 
   <p>
     <a href="README.md">English</a> ·
@@ -15,6 +15,7 @@
     <a href="https://lookposeai.com/ja/"><img src="https://img.shields.io/badge/Web_%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA-lookposeai.com-111827?style=for-the-badge" alt="Web スタジオ" /></a>
     <a href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn"><img src="https://img.shields.io/badge/Chrome_%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD-%E7%84%A1%E6%96%99%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome ウェブストア" /></a>
     <a href="https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld"><img src="https://img.shields.io/badge/Edge_%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD-%E7%84%A1%E6%96%99%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Microsoft Edge アドオン" /></a>
+    <a href="https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/"><img src="https://img.shields.io/badge/Firefox_%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD-%E7%84%A1%E6%96%99%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons" /></a>
     <a href="https://lookposeai.github.io/lookpose-ai/ja/"><img src="https://img.shields.io/badge/%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E3%83%8F%E3%83%96-GitHub_Pages-059669?style=for-the-badge" alt="ドキュメントハブ" /></a>
     <a href="https://www.youtube.com/watch?v=IlGeHdSQ8R0"><img src="https://img.shields.io/badge/%E3%83%87%E3%83%A2%E5%8B%95%E7%94%BB-YouTube-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube デモ動画" /></a>
   </p>
@@ -42,7 +43,7 @@ Web スタジオ、445+ マルチ角度ポーズライブラリ、5つの体型�
 
 ## LookPose AI とは？
 
-**LookPose AI** は、長文プロンプトによる試行錯誤を **「ポーズ + 衣装 + モデル」の3スロット視覚リファレンス制作** に置き換える AI ファッションスタジオです。Web 版 **[lookposeai.com/ja](https://lookposeai.com/ja/)** とブラウザ拡張機能（**[Chrome ウェブストア](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)** / **[Microsoft Edge アドオン](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)**）の両方で、一貫性の高いルックブックやバーチャル試着画像を素早く生成できます。
+**LookPose AI** は、長文プロンプトによる試行錯誤を **「ポーズ + 衣装 + モデル」の3スロット視覚リファレンス制作** に置き換える AI ファッションスタジオです。Web 版 **[lookposeai.com/ja](https://lookposeai.com/ja/)** とブラウザ拡張機能（**[Chrome ウェブストア](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)** / **[Microsoft Edge アドオン](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)** / **[Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/)**）の両方で、一貫性の高いルックブックやバーチャル試着画像を素早く生成できます。
 
 ### 1. Web スタジオ — 視覚リファレンス・ルックブック制作
 - **445+ マルチ角度ラインアートポーズ**：98の基本ポーズ × 最大5アングル（正面・3/4・横・ハイ・ロー）を純白背景の線画で収録。スタジオの灰背景が屋外やエディトリアルシーンに滲みません。

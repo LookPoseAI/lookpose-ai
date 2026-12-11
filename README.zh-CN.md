@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="LookPose AI Logo" width="80" height="80" />
   <h1>LookPose AI — 官方文档、更新日志与用户反馈中心</h1>
-  <p><strong>AI 时尚姿势与穿搭参考工作室 + Chrome &amp; Edge 一键跨站虚拟试穿插件</strong></p>
+  <p><strong>AI 时尚姿势与穿搭参考工作室 + Chrome / Edge / Firefox 一键跨站虚拟试穿插件</strong></p>
 
   <p>
     <a href="README.md">English</a> ·
@@ -15,6 +15,7 @@
     <a href="https://lookposeai.com/zh-cn/"><img src="https://img.shields.io/badge/Web_%E5%B7%A5%E4%BD%9C%E5%AE%A4-lookposeai.com-111827?style=for-the-badge" alt="Web 工作室" /></a>
     <a href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn"><img src="https://img.shields.io/badge/Chrome_%E6%8F%92%E4%BB%B6-%E5%85%8D%E8%B4%B9%E5%AE%89%E8%A3%85-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome 应用商店" /></a>
     <a href="https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld"><img src="https://img.shields.io/badge/Edge_%E6%8F%92%E4%BB%B6-%E5%85%8D%E8%B4%B9%E5%AE%89%E8%A3%85-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Microsoft Edge 外接程序" /></a>
+    <a href="https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/"><img src="https://img.shields.io/badge/Firefox_%E6%8F%92%E4%BB%B6-%E5%85%8D%E8%B4%B9%E5%AE%89%E8%A3%85-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons" /></a>
     <a href="https://lookposeai.github.io/lookpose-ai/zh-cn/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E7%AB%99-GitHub_Pages-059669?style=for-the-badge" alt="在线文档站" /></a>
     <a href="https://www.youtube.com/watch?v=IlGeHdSQ8R0"><img src="https://img.shields.io/badge/%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91-YouTube-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube 演示视频" /></a>
   </p>
@@ -42,7 +43,7 @@
 
 ## 什么是 LookPose AI？
 
-**LookPose AI** 用直观的 **「姿势 + 服装 + 模特」三槽位可视化参考工作流** 取代反复猜词写 Prompt，让时尚品牌、跨境电商卖家、造型师与创作者都能在网页端 **[lookposeai.com/zh-cn](https://lookposeai.com/zh-cn/)** 或浏览器插件（**[Chrome 应用商店](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)** / **[Microsoft Edge 商店](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)**）中快速生成风格一致的商业级时尚大片与虚拟试穿效果图。
+**LookPose AI** 用直观的 **「姿势 + 服装 + 模特」三槽位可视化参考工作流** 取代反复猜词写 Prompt，让时尚品牌、跨境电商卖家、造型师与创作者都能在网页端 **[lookposeai.com/zh-cn](https://lookposeai.com/zh-cn/)** 或浏览器插件（**[Chrome 应用商店](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn)** / **[Microsoft Edge 商店](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)** / **[Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/)**）中快速生成风格一致的商业级时尚大片与虚拟试穿效果图。
 
 ### 1. Web 工作室 — 可视化时尚参考工作台
 - **445+ 多角度解剖学线稿姿势库**：98 个基础时尚姿势 × 多达 5 种机位视角（正面、3/4 侧、侧面、高机位、低机位），全部采用纯白底规范线稿，彻底避免灰底棚拍背景污染你的户外或杂志场景。
